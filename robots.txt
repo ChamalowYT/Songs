@@ -1,0 +1,38 @@
+# robots.txt for SOS Compagnon
+# https://soscompagnon.fr
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /*.json$
+Disallow: /*?*debug*
+
+# Crawl-delay for good citizenship
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://soscompagnon.fr/sitemap.xml
+
+# Special rules for specific bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /img/
+Allow: /pwa/icons/
+
+User-agent: bingbot
+Allow: /
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: SemrushBot
+Crawl-delay: 10

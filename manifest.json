@@ -1,0 +1,150 @@
+{
+  "name": "SOS Compagnon - Service d'Animaux Perdus",
+  "short_name": "SOS Compagnon",
+  "description": "Service professionnel de recherche d'animaux perdus, affiches, enquêtes de voisinage et livraison d'articles animaliers",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#EF5D1C",
+  "orientation": "portrait-primary",
+  "dir": "ltr",
+  "lang": "fr-FR",
+  "categories": ["lifestyle", "utilities", "social"],
+  "icons": [
+    {
+      "src": "/pwa/icons/icon-57.png",
+      "sizes": "57x57",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icons/icon-60.png",
+      "sizes": "60x60",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icons/icon-76.png",
+      "sizes": "76x76",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icons/icon-114.png",
+      "sizes": "114x114",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icons/icon-120.png",
+      "sizes": "120x120",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icons/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pwa/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/pwa/screenshots/desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Vue bureau de SOS Compagnon"
+    },
+    {
+      "src": "/pwa/screenshots/mobile.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "label": "Vue mobile de SOS Compagnon"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Voir les animaux perdus",
+      "short_name": "Animaux",
+      "description": "Consulter la liste des animaux perdus",
+      "url": "/animaux",
+      "icons": [
+        {
+          "src": "/pwa/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Signaler un animal",
+      "short_name": "Signaler",
+      "description": "Signaler un animal perdu ou trouvé",
+      "url": "/ajouter",
+      "icons": [
+        {
+          "src": "/pwa/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Carte interactive",
+      "short_name": "Carte",
+      "description": "Voir la carte des animaux",
+      "url": "/carte",
+      "icons": [
+        {
+          "src": "/pwa/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Nous contacter",
+      "short_name": "Contact",
+      "description": "Contacter SOS Compagnon",
+      "url": "/contact",
+      "icons": [
+        {
+          "src": "/pwa/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "iarc_rating_id": ""
+}
