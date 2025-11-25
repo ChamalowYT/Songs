@@ -1,0 +1,60 @@
+# ===== COMMENT RÉCUPÉRER VOS FICHIERS =====
+
+## Option 1 : Depuis votre ordinateur (si vous avez cloné le dépôt)
+
+Ouvrez un terminal et tapez :
+
+1. Allez dans le dossier du projet :
+   cd /chemin/vers/Songs
+
+2. Récupérez les dernières modifications :
+   git fetch origin
+
+3. Basculez sur la nouvelle branche :
+   git checkout claude/setup-pwa-manifest-01PWFL7wEqnmoXowgNohS6xN
+
+4. Vos fichiers sont maintenant disponibles dans le dossier !
+
+
+## Option 2 : Télécharger depuis GitHub (PLUS SIMPLE)
+
+1. Allez sur : https://github.com/ChamalowYT/Songs
+
+2. Cliquez sur le bouton "main" → Sélectionnez la branche "claude/setup-pwa-manifest-01PWFL7wEqnmoXowgNohS6xN"
+
+3. Cliquez sur le bouton vert "Code" → "Download ZIP"
+
+4. Dézippez le fichier
+
+
+## Option 3 : Copier les fichiers directement (ICI ET MAINTENANT)
+
+Tous les fichiers sont DÉJÀ dans ce dossier :
+/home/user/Songs/
+
+Vous pouvez les copier directement vers votre serveur !
+
+
+## ===== LISTE DES FICHIERS CRÉÉS =====
+
+✅ index.php                 - Page principale améliorée
+✅ css/main.css             - Styles externalisés
+✅ js/main.js               - JavaScript amélioré
+✅ manifest.json            - Configuration PWA
+✅ sw.js                    - Service Worker
+✅ offline.html             - Page hors ligne
+✅ robots.txt               - Directives pour moteurs de recherche
+✅ sitemap.xml              - Plan du site
+✅ .htaccess                - Configuration Apache
+✅ README.md                - Documentation
+
+
+## ===== PROCHAINES ÉTAPES =====
+
+1. Récupérez les fichiers (une des options ci-dessus)
+2. Uploadez-les sur votre serveur web (via FTP/SFTP)
+3. Créez les icônes PWA manquantes
+4. Testez votre site !
+
+
+Besoin d'aide ? Contactez-moi !
